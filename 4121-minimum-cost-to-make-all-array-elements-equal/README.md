@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal">4437. Minimum Cost to Make All Array Elements Equal</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code>.</p>
+<h2><a href="https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal">4121. Minimum Cost to Make All Array Elements Equal</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code>.</p>
 
 <p>You may perform <strong>any</strong> of the following operations <strong>any</strong> number of times, in <strong>any</strong> order.</p>
 
