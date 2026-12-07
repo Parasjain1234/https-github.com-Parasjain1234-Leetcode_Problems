@@ -25,7 +25,7 @@ while(!pq.empty()) {
     string st = pq.top().second;
     pq.pop();
 
-    if(ct > mp[st]) continue;
+    
 
     if(st == tar) return ct;
 
