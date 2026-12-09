@@ -53,11 +53,11 @@ public:
             s1+= nums[i];
 
             if(s1==k){
-                s1-=nums[i];
+                
                 if(nums[0]== nums[n-1]) return {};
                 else if(nums[n-1]> nums[i]) swap(nums[i], nums[n-1]);
                 else swap(nums[n-1], nums[0]);
-                s1+= nums[i];
+              
             }
         }
 
