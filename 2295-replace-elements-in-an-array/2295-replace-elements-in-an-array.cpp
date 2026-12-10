@@ -21,13 +21,13 @@ public:
 
         int n = nums.size();
 
-unordered_set<int> st;
-unordered_map<int, vector<int>> mp;
+        unordered_set<int> st;
+        unordered_map<int, vector<int>> mp;
 
-for(int i = 0; i < n; i++) {
-    st.insert(nums[i]);
-    mp[nums[i]].push_back(i);
-}
+         for(int i = 0; i < n; i++) {
+             st.insert(nums[i]);
+             mp[nums[i]].push_back(i);
+         }
 
 for(auto it : operations) {
     int u = it[0];
