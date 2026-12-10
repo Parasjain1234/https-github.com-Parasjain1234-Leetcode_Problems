@@ -36,6 +36,7 @@ for(auto it : operations) {
     if(st.count(u) && !st.count(v)) {
         for(auto idx : mp[u]) {
             nums[idx] = v;
+            break;
         }
 
         mp[v] = mp[u];
