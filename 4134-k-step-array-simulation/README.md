@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/k-step-array-simulation">4488. K-Step Array Simulation</a></h2><h3>Easy</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code> and an integer <code>k</code>.</p>
+<h2><a href="https://leetcode.com/problems/k-step-array-simulation/description/">4134. K-Step Array Simulation</a></h2><h3>Easy</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code> and an integer <code>k</code>.</p>
 
 <p>Initially, <code>updated</code> is a copy of <code>nums</code>.</p>
 
